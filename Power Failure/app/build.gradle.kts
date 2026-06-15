@@ -1,10 +1,9 @@
+import org.gradle.kotlin.dsl.support.uppercaseFirstChar
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 import org.jetbrains.kotlin.gradle.plugin.extraProperties
-import java.util.Locale
 
 plugins {
     alias(alibs.plugins.android.application)
-    alias(alibs.plugins.kotlin.android)
     alias(alibs.plugins.compose.compiler)
     alias(alibs.plugins.crashlytics)
     alias(alibs.plugins.google.services)
@@ -157,26 +156,14 @@ dependencies {
 
 // Disable Google Services plugin for some flavors.
 afterEvaluate {
-    val useGoogleGcmExtras = mutableMapOf<String, Boolean>()
     android.productFlavors.forEach { flavor ->
-        val flavorName = flavor.name
+        val flavorName = flavor.name.uppercaseFirstChar()
         val extras = flavor.extraProperties
         val useGoogleGcm = extras.has("useGoogleGcm") && (extras["useGoogleGcm"] as Boolean)
-        useGoogleGcmExtras[flavorName] = useGoogleGcm
-    }
-    android.applicationVariants.forEach { variant ->
-        val variantName = variant.name.capitalize(Locale.ROOT)
-
-        var useGoogleGcm = false
-        variant.productFlavors.forEach { flavor ->
-            val flavorName = flavor.name
-            useGoogleGcm = useGoogleGcm or (useGoogleGcmExtras[flavorName] ?: false)
-        }
-
-        tasks.filter { task ->
+        tasks.matching { task ->
             val taskName = task.name
-            (taskName.endsWith(variantName) && taskName.contains("Crashlytics"))
-                    || taskName.endsWith(variantName + "GoogleServices")
+            taskName.contains(flavorName) &&
+                    (taskName.endsWith("GoogleServices") || taskName.contains("Crashlytics"))
         }.forEach { task ->
             task.enabled = useGoogleGcm
         }
