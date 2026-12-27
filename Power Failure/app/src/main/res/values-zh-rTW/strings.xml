@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Application. -->
+    <string name="app_name">停電監測器</string>
+
+    <!-- Activity. -->
+    <string name="start_monitor">開始監測</string>
+    <string name="stop_monitor">停止監測</string>
+
+    <!-- Service. -->
+    <string name="monitor_started">已開始監測供電狀態。</string>
+    <string name="monitor_stopped">已停止監測供電狀態。</string>
+    <string name="plugged_unknown">無法辨識電源類型。</string>
+    <string name="plugged_unplugged">未連接外部電源。</string>
+    <string name="plugged_ac">已連接交流電充電器。</string>
+    <string name="plugged_dock">已連接充電座。</string>
+    <string name="plugged_usb">已透過 USB 連接埠供電。</string>
+    <string name="plugged_wireless">已連接無線充電器。</string>
+    <string name="power_failed_on">供電已於 %1$s 中斷</string>
+    <string name="power_restored_on">供電已於 %1$s 恢復</string>
+
+    <!-- About -->
+    <string name="issue_title">意見回饋</string>
+    <string name="issue_summary">回報問題或提出功能建議。</string>
+
+    <!-- Delay -->
+    <string name="delay_title">提醒延遲時間</string>
+
+    <!-- Message -->
+    <string name="sms_title">傳送簡訊</string>
+    <string name="sms_recipient_title">簡訊收件人</string>
+</resources>

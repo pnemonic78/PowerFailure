@@ -8,25 +8,25 @@
     <string name="stop_monitor">停止监控</string>
 
     <!-- Service. -->
-    <string name="monitor_started">开始监视电源故障。</string>
-    <string name="monitor_stopped">电源故障监视已停止。</string>
-    <string name="plugged_unknown">未知的电源。</string>
-    <string name="plugged_unplugged">拔下-没有电源。</string>
-    <string name="plugged_ac">电源是交流充电器。</string>
-    <string name="plugged_dock">电源是一个扩展坞。</string>
-    <string name="plugged_usb">电源是USB端口。</string>
-    <string name="plugged_wireless">电源是无线的。</string>
-    <string name="power_failed_on">%1$s日发生电源故障</string>
-    <string name="power_restored_on">%1$s恢复供电</string>
+    <string name="monitor_started">已开始监控供电状态。</string>
+    <string name="monitor_stopped">已停止监控供电状态。</string>
+    <string name="plugged_unknown">无法识别电源类型。</string>
+    <string name="plugged_unplugged">未连接外部电源。</string>
+    <string name="plugged_ac">已连接交流充电器。</string>
+    <string name="plugged_dock">已连接充电底座。</string>
+    <string name="plugged_usb">已通过 USB 接口供电。</string>
+    <string name="plugged_wireless">已连接无线充电器。</string>
+    <string name="power_failed_on">供电已于 %1$s 中断</string>
+    <string name="power_restored_on">供电已于 %1$s 恢复</string>
 
     <!-- About -->
-    <string name="issue_title">问题</string>
-    <string name="issue_summary">报告问题或请求新功能。</string>
+    <string name="issue_title">问题反馈</string>
+    <string name="issue_summary">报告问题或提出功能建议。</string>
 
     <!-- Delay -->
-    <string name="delay_title">延误</string>
+    <string name="delay_title">提醒延迟</string>
 
     <!-- Message -->
-    <string name="sms_title">发简讯</string>
-    <string name="sms_recipient_title">短信接收人</string>
+    <string name="sms_title">发送短信</string>
+    <string name="sms_recipient_title">短信收件人</string>
 </resources>
